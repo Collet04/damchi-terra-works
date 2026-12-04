@@ -1,0 +1,3008 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0D2240" />
+  <title>Damchi Terra Works (Private) Limited | Civil &amp; Construction Engineering</title>
+  <meta name="description" content="Damchi Terra Works (Private) Limited — Civil & Construction Engineering in Zimbabwe. Structural & Architectural Consultancy, Contracting, Project Management, Construction & Material Supply." />
+
+  <!-- Unique Custom DAMCHI "DC" Monogram SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D2240'/%3E%3Cpath d='M12 16h14c9 0 15 6 15 16s-6 16-15 16H12V16zm8 7v18h6c5 0 8-3.5 8-9s-3-9-8-9h-6z' fill='%23FFFFFF'/%3E%3Cpath d='M52 26c-2.5-4.5-7-7-12-7-7.5 0-13 5.5-13 13 0 3.2 1 6 2.8 8.3l4.2-5.8c-.8-1-1.2-2-1.2-3 0-4.2 2.8-7 7-7 2.8 0 5 1.3 6.4 3.5L52 26zm-4.5 10c-1.5 2.2-4 3.5-7 3.5-1.5 0-3-.4-4-1.2L33 43.2c2.2 1.5 4.8 2.3 7.8 2.3 5 0 9.5-2.5 12-6.8L47.5 36z' fill='%2394A3B8'/%3E%3Cpolygon points='38,29 44,29 33,46 27,46' fill='%23EE5612'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D2240'/%3E%3Cpath d='M12 16h14c9 0 15 6 15 16s-6 16-15 16H12V16zm8 7v18h6c5 0 8-3.5 8-9s-3-9-8-9h-6z' fill='%23FFFFFF'/%3E%3Cpolygon points='38,29 44,29 33,46 27,46' fill='%23EE5612'/%3E%3C/svg%3E" />
+
+  <!-- Industrial & Corporate Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ==========================================================================
+       1. BRAND DESIGN TOKENS (Extracted from DAMCHI Logo & Company Profile)
+       ========================================================================== */
+    :root {
+      --navy: #0D2240;
+      --navy-dark: #071529;
+      --navy-light: #16335C;
+      --orange: #EE5612;
+      --orange-hover: #D44709;
+      --orange-soft: rgba(238, 86, 18, 0.12);
+      --slate: #4D555E;
+      --slate-light: #6B7280;
+      --bg-light: #F4F6F9;
+      --bg-white: #FFFFFF;
+      --border: #E2E8F0;
+      --text-main: #1E293B;
+      --text-muted: #526075;
+
+      --font-display: 'Barlow Condensed', system-ui, -apple-system, sans-serif;
+      --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+
+      --shadow-sm: 0 4px 12px rgba(13, 34, 64, 0.06);
+      --shadow-md: 0 12px 28px rgba(13, 34, 64, 0.10);
+      --shadow-lg: 0 24px 48px rgba(13, 34, 64, 0.16);
+      --radius: 8px;
+      --transition: all 0.28s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    /* ==========================================================================
+       2. RESET & BASE STYLES
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-main);
+      background-color: var(--bg-white);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-display);
+      color: var(--navy);
+      line-height: 1.12;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    .section {
+      padding: 5.25rem 0;
+    }
+
+    .section-light {
+      background-color: var(--bg-light);
+    }
+
+    .section-header {
+      max-width: 740px;
+      margin-bottom: 3rem;
+    }
+
+    .section-header.center {
+      margin-left: auto;
+      margin-right: auto;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 0.6rem;
+    }
+
+    .eyebrow::before {
+      content: "";
+      display: inline-block;
+      width: 24px;
+      height: 3px;
+      background-color: var(--orange);
+    }
+
+    .section-header.center .eyebrow::after {
+      content: "";
+      display: inline-block;
+      width: 24px;
+      height: 3px;
+      background-color: var(--orange);
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 3.05rem);
+      font-weight: 800;
+      margin-bottom: 0.9rem;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 1.03rem;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.55rem;
+      padding: 0.88rem 1.75rem;
+      border-radius: 5px;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 0.94rem;
+      cursor: pointer;
+      border: 2px solid transparent;
+      transition: var(--transition);
+      text-align: center;
+    }
+
+    .btn-primary {
+      background-color: var(--orange);
+      color: #FFFFFF;
+      box-shadow: 0 6px 20px rgba(238, 86, 18, 0.28);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--orange-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 26px rgba(238, 86, 18, 0.36);
+    }
+
+    .btn-outline-light {
+      border-color: rgba(255, 255, 255, 0.72);
+      color: #FFFFFF;
+      background: rgba(13, 34, 64, 0.45);
+      backdrop-filter: blur(4px);
+    }
+
+    .btn-outline-light:hover {
+      background: #FFFFFF;
+      color: var(--navy);
+      border-color: #FFFFFF;
+    }
+
+    /* ==========================================================================
+       3. TOP BAR & STICKY NAVIGATION
+       ========================================================================== */
+    .top-bar {
+      background-color: var(--navy-dark);
+      color: #CBD5E1;
+      font-size: 0.81rem;
+      padding: 0.55rem 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .top-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .top-bar-info {
+      display: flex;
+      gap: 1.4rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .top-bar-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      transition: color 0.2s ease;
+    }
+
+    .top-bar-item:hover {
+      color: #FFFFFF;
+    }
+
+    .top-bar-item svg {
+      width: 14px;
+      height: 14px;
+      color: var(--orange);
+      flex-shrink: 0;
+    }
+
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+
+    .brand-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      flex-shrink: 0;
+    }
+
+    .brand-logo svg {
+      height: 58px;
+      width: auto;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.75rem;
+    }
+
+    .nav-links a:not(.btn) {
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--navy);
+      position: relative;
+      padding: 0.3rem 0;
+      transition: var(--transition);
+    }
+
+    .nav-links a:not(.btn)::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2.5px;
+      background-color: var(--orange);
+      transition: width 0.25s ease;
+    }
+
+    .nav-links a:not(.btn):hover {
+      color: var(--orange);
+    }
+
+    .nav-links a:not(.btn):hover::after {
+      width: 100%;
+    }
+
+    .mobile-toggle {
+      display: none;
+      background: none;
+      border: 1.5px solid var(--border);
+      border-radius: 6px;
+      cursor: pointer;
+      color: var(--navy);
+      padding: 0.45rem;
+    }
+
+    /* ==========================================================================
+       4. HERO SECTION WITH BACKGROUND CONSTRUCTION VIDEO & READABILITY SCRIM
+       ========================================================================== */
+    .hero {
+      position: relative;
+      min-height: 78vh;
+      display: flex;
+      align-items: center;
+      background-color: var(--navy-dark);
+      color: #FFFFFF;
+      padding: 4.5rem 0 7.5rem;
+      overflow: hidden;
+    }
+
+    /* Ken Burns Animated Fallback Image Layer (active while video buffers or if offline) */
+    .hero-fallback-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      background: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=80') center/cover no-repeat;
+      animation: heroKenBurns 22s ease-in-out infinite alternate;
+    }
+
+    @keyframes heroKenBurns {
+      0% { transform: scale(1) translate3d(0, 0, 0); }
+      100% { transform: scale(1.08) translate3d(-1.5%, -1%, 0); }
+    }
+
+    /* Live Background Video of Construction Site & Machinery */
+    .hero-video {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      z-index: 1;
+      filter: contrast(1.06) saturate(0.92);
+    }
+
+    /* High-Contrast Directional Scrim Ensuring 100% Text Visibility */
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background:
+        linear-gradient(
+          98deg,
+          rgba(7, 21, 41, 0.94) 0%,
+          rgba(13, 34, 64, 0.86) 46%,
+          rgba(13, 34, 64, 0.62) 76%,
+          rgba(7, 21, 41, 0.52) 100%
+        ),
+        linear-gradient(
+          180deg,
+          rgba(7, 21, 41, 0.35) 0%,
+          rgba(7, 21, 41, 0.15) 55%,
+          rgba(7, 21, 41, 0.72) 100%
+        );
+    }
+
+    .hero-grid {
+      position: relative;
+      z-index: 3;
+      max-width: 760px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(13, 34, 64, 0.75);
+      border: 1px solid rgba(238, 86, 18, 0.65);
+      color: #FFB491;
+      padding: 0.42rem 1rem;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 1.25rem;
+      backdrop-filter: blur(6px);
+    }
+
+    .hero h1 {
+      color: #FFFFFF;
+      font-size: clamp(2.55rem, 5.4vw, 4.45rem);
+      font-weight: 800;
+      margin-bottom: 1.15rem;
+      line-height: 1.04;
+      text-shadow: 0 3px 18px rgba(0, 0, 0, 0.55);
+    }
+
+    .hero h1 span {
+      color: var(--orange);
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1rem, 1.65vw, 1.14rem);
+      color: #E8EEF7;
+      margin-bottom: 1.5rem;
+      max-width: 630px;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+    }
+
+    .hero-disciplines {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+      margin-bottom: 1.95rem;
+    }
+
+    .discipline-tag {
+      background: rgba(7, 21, 41, 0.68);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      padding: 0.35rem 0.85rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #F1F5F9;
+      backdrop-filter: blur(4px);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* Subtle Video Motion Toggle Pill */
+    .video-ctrl-btn {
+      position: absolute;
+      right: 1.5rem;
+      bottom: 5.5rem;
+      z-index: 4;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: rgba(7, 21, 41, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #E2E8F0;
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      font-family: var(--font-body);
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      backdrop-filter: blur(6px);
+      transition: var(--transition);
+    }
+
+    .video-ctrl-btn:hover {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: #FFFFFF;
+    }
+
+    /* ==========================================================================
+       5. STATS BAR (FLOATING COUNTERS)
+       ========================================================================== */
+    .stats-wrapper {
+      position: relative;
+      z-index: 10;
+      margin-top: -4.25rem;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: #FFFFFF;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-lg);
+      border-top: 5px solid var(--orange);
+      overflow: hidden;
+    }
+
+    .stat-card {
+      padding: 1.9rem 1.25rem;
+      text-align: center;
+      border-right: 1px solid var(--border);
+    }
+
+    .stat-card:last-child {
+      border-right: none;
+    }
+
+    .stat-number {
+      font-family: var(--font-display);
+      font-size: 2.8rem;
+      font-weight: 800;
+      color: var(--navy);
+      line-height: 1;
+      margin-bottom: 0.35rem;
+    }
+
+    .stat-number span {
+      color: var(--orange);
+    }
+
+    .stat-label {
+      font-size: 0.83rem;
+      font-weight: 700;
+      color: var(--slate);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    /* ==========================================================================
+       6. ABOUT US, VISION/MISSION & CORE VALUES
+       ========================================================================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.05fr;
+      gap: 3.75rem;
+      align-items: center;
+    }
+
+    .about-media {
+      position: relative;
+    }
+
+    .about-img-main {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      aspect-ratio: 4/3;
+    }
+
+    .about-img-main img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-reg-badge {
+      position: absolute;
+      bottom: -20px;
+      right: -16px;
+      background-color: var(--navy);
+      color: #FFFFFF;
+      padding: 1.25rem 1.6rem;
+      border-radius: var(--radius);
+      border-left: 5px solid var(--orange);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .about-reg-badge strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      color: var(--orange);
+      line-height: 1.1;
+    }
+
+    .about-reg-badge span {
+      font-size: 0.8rem;
+      color: #CBD5E1;
+    }
+
+    .vision-mission-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.1rem;
+      margin: 1.75rem 0;
+    }
+
+    .vm-card {
+      padding: 1.45rem;
+      border-radius: var(--radius);
+      border-top: 4px solid var(--orange);
+    }
+
+    .vm-card.navy {
+      background-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .vm-card.navy h4 {
+      color: #FFFFFF;
+    }
+
+    .vm-card.light {
+      background-color: var(--bg-light);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--orange);
+    }
+
+    .vm-card h4 {
+      font-size: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .vm-card p {
+      font-size: 0.89rem;
+      line-height: 1.55;
+      opacity: 0.92;
+    }
+
+    .core-values-wrap {
+      margin-top: 3.5rem;
+      padding-top: 3rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 1.75rem;
+    }
+
+    .value-box {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+      background: #FFFFFF;
+      padding: 1.25rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .value-square {
+      width: 14px;
+      height: 14px;
+      background-color: var(--orange);
+      border-radius: 2px;
+      margin-top: 5px;
+      flex-shrink: 0;
+    }
+
+    .value-box h4 {
+      font-size: 1.15rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .value-box p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       7. INTERACTIVE 3D HOUSE CONSTRUCTION ANIMATION + OUR 5-STEP APPROACH
+       ========================================================================== */
+    .build-process-section {
+      background: linear-gradient(180deg, var(--navy-dark) 0%, var(--navy) 100%);
+      color: #FFFFFF;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .build-process-section .section-title { color: #FFFFFF; }
+    .build-process-section .section-desc { color: #CBD5E1; }
+
+    .build-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.15fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .build-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .build-step-item {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-left: 4px solid transparent;
+      border-radius: var(--radius);
+      padding: 1.05rem 1.25rem;
+      cursor: pointer;
+      transition: var(--transition);
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .build-step-item.active,
+    .build-step-item:hover {
+      background: rgba(255, 255, 255, 0.11);
+      border-left-color: var(--orange);
+      transform: translateX(5px);
+    }
+
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(238, 86, 18, 0.2);
+      border: 1.5px solid var(--orange);
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .build-step-item.active .step-num {
+      background: var(--orange);
+    }
+
+    .step-content h4 {
+      color: #FFFFFF;
+      font-size: 1.15rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .step-content p {
+      font-size: 0.87rem;
+      color: #CBD5E1;
+    }
+
+    .scene-3d-card {
+      background: radial-gradient(circle at 50% 35%, #16335C 0%, #08162B 100%);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .build-progress-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 0.75rem;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #E2E8F0;
+    }
+
+    .build-progress-bar {
+      width: 100%;
+      height: 6px;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 1rem;
+    }
+
+    .build-progress-fill {
+      height: 100%;
+      background: var(--orange);
+      width: 20%;
+      transition: width 0.5s ease;
+    }
+
+    .camera-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .cam-btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+
+    .cam-btn {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #E2E8F0;
+      padding: 0.34rem 0.72rem;
+      border-radius: 4px;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .cam-btn.active,
+    .cam-btn:hover {
+      background: var(--orange);
+      border-color: var(--orange);
+      color: #FFFFFF;
+    }
+
+    .drag-hint {
+      font-size: 0.75rem;
+      color: #94A3B8;
+    }
+
+    /* True CSS 3D Isometric Architectural Stage */
+    .viewport-3d {
+      width: 100%;
+      height: 360px;
+      perspective: 1100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: grab;
+      touch-action: none;
+      user-select: none;
+      overflow: hidden;
+      position: relative;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 28px 28px;
+      border-radius: 8px;
+    }
+
+    .viewport-3d:active {
+      cursor: grabbing;
+    }
+
+    .world-3d {
+      position: relative;
+      width: 260px;
+      height: 200px;
+      transform-style: preserve-3d;
+      transform: rotateX(60deg) rotateZ(-36deg);
+      transition: transform 0.12s linear;
+    }
+
+    .world-3d.smooth-cam {
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .stage-3d {
+      position: absolute;
+      inset: 0;
+      transform-style: preserve-3d;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateZ(65px);
+      transition: opacity 0.55s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .stage-3d.visible {
+      opacity: 1;
+      transform: translateZ(0px);
+    }
+
+    .box-3d {
+      position: absolute;
+      transform-style: preserve-3d;
+    }
+
+    .face {
+      position: absolute;
+      backface-visibility: visible;
+    }
+
+    .face-top { width: 100%; height: 100%; }
+
+    .ground-base { width: 260px; height: 200px; left: 0; top: 0; transform: translateZ(0px); }
+    .ground-base .face-top { background: #3D5A45; transform: translateZ(8px); border: 1px solid #4E7358; }
+    .ground-base .face-front { left: 0; width: 260px; height: 8px; top: calc(200px - 8px); transform-origin: 0 100%; transform: rotateX(-90deg); background: #4A3B31; }
+    .ground-base .face-back  { left: 0; width: 260px; height: 8px; top: -8px; transform-origin: 0 100%; transform: rotateX(-90deg); background: #382C24; }
+    .ground-base .face-left  { left: 0; top: -8px; width: 200px; height: 8px; transform-origin: 0 100%; transform: rotateZ(90deg) rotateX(-90deg); background: #3F3229; }
+    .ground-base .face-right { left: 260px; top: -8px; width: 200px; height: 8px; transform-origin: 0 100%; transform: rotateZ(90deg) rotateX(-90deg); background: #524237; }
+
+    .gravel-pad { width: 200px; height: 136px; left: 30px; top: 24px; transform: translateZ(8px); }
+    .gravel-pad .face-top {
+      background: repeating-linear-gradient(45deg, #8B7355, #8B7355 4px, #7A6348 4px, #7A6348 8px);
+      transform: translateZ(4px);
+      border: 1.5px dashed #EE5612;
+    }
+
+    .foundation-slab { width: 190px; height: 120px; left: 35px; top: 32px; transform: translateZ(12px); }
+    .foundation-slab .face-top {
+      background:
+        linear-gradient(rgba(238,86,18,0.22) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(238,86,18,0.22) 1px, transparent 1px),
+        #94A3B8;
+      background-size: 16px 16px;
+      transform: translateZ(10px);
+      border: 1px solid #CBD5E1;
+    }
+    .foundation-slab .face-front { left: 0; width: 190px; height: 10px; top: calc(120px - 10px); transform-origin: 0 100%; transform: rotateX(-90deg); background: #64748B; }
+    .foundation-slab .face-back  { left: 0; width: 190px; height: 10px; top: -10px; transform-origin: 0 100%; transform: rotateX(-90deg); background: #475569; }
+    .foundation-slab .face-left  { left: 0; top: -10px; width: 120px; height: 10px; transform-origin: 0 100%; transform: rotateZ(90deg) rotateX(-90deg); background: #526071; }
+    .foundation-slab .face-right { left: 190px; top: -10px; width: 120px; height: 10px; transform-origin: 0 100%; transform: rotateZ(90deg) rotateX(-90deg); background: #74849B; }
+
+    .main-walls { width: 124px; height: 104px; left: 98px; top: 40px; transform: translateZ(22px); }
+    .main-walls .face-top { background: #CBD5E1; transform: translateZ(56px); }
+    .main-walls .face-front {
+      left: 0; width: 124px; height: 56px; top: calc(104px - 56px);
+      transform-origin: 0 100%; transform: rotateX(-90deg);
+      background: linear-gradient(180deg, #F8FAFC 0%, #E2E8F0 100%);
+      border-bottom: 5px solid #4D555E;
+    }
+    .main-walls .face-back { left: 0; width: 124px; height: 56px; top: -56px; transform-origin: 0 100%; transform: rotateX(-90deg); background: #CBD5E1; }
+    .main-walls .face-left { left: 0; top: -56px; width: 104px; height: 56px; transform-origin: 0 100%; transform: rotateZ(90deg) rotateX(-90deg); background: #DCE4EE; }
+    .main-walls .face-right { left: 124px; top: -56px; width: 104px; height: 56px; transform-origin: 0 100%; transform: rotateZ(90deg) rotateX(-90deg); background: #E8EEF5; }
+
+    .garage-wing { width: 62px; height: 92px; left: 38px; top: 48px; transform: translateZ(22px); }
+    .garage-wing .face-top { background: #CBD5E1; transform: translateZ(48px); }
+    .garage-wing .face-front { left: 0; width: 62px; height: 48px; top: calc(92px - 48px); transform-origin: 0 100%; transform: rotateX(-90deg); background: #E2E8F0; border: 4px solid #94A3B8; }
+    .garage-wing .face-back { left: 0; width: 62px; height: 48px; top: -48px; transform-origin: 0 100%; transform: rotateX(-90deg); background: #CBD5E1; }
+    .garage-wing .face-left { left: 0; top: -48px; width: 92px; height: 48px; transform-origin: 0 100%; transform: rotateZ(90deg) rotateX(-90deg); background: #D3DCE6; }
+
+    .stone-pillar { width: 16px; height: 16px; left: 210px; top: 134px; transform: translateZ(22px); }
+    .stone-pillar .face-top { background: #334155; transform: translateZ(62px); }
+    .stone-pillar .face-front { left: 0; width: 16px; height: 62px; top: calc(16px - 62px); transform-origin: 0 100%; transform: rotateX(-90deg); background: repeating-linear-gradient(0deg, #334155 0 4px, #1E293B 4px 6px); }
+    .stone-pillar .face-right { left: 16px; top: -62px; width: 16px; height: 62px; transform-origin: 0 100%; transform: rotateZ(90deg) rotateX(-90deg); background: repeating-linear-gradient(0deg, #475569 0 4px, #334155 4px 6px); }
+    .stone-pillar .face-left { left: 0; top: -62px; width: 16px; height: 62px; transform-origin: 0 100%; transform: rotateZ(90deg) rotateX(-90deg); background: #1E293B; }
+
+    .roof-main { width: 138px; height: 118px; left: 94px; top: 33px; transform: translateZ(83px) rotateY(-8deg); transform-style: preserve-3d; }
+    .roof-main .face-top {
+      background: linear-gradient(135deg, #1E293B 0%, #0D2240 100%);
+      transform: translateZ(6px);
+      border: 2px solid #EE5612;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    }
+    .roof-main .face-front { left: 0; width: 138px; height: 6px; top: calc(118px - 6px); transform-origin: 0 100%; transform: rotateX(-90deg); background: #FFFFFF; }
+    .roof-main .face-right { left: 138px; top: -6px; width: 118px; height: 6px; transform-origin: 0 100%; transform: rotateZ(90deg) rotateX(-90deg); background: #EE5612; }
+
+    .roof-garage { width: 72px; height: 106px; left: 31px; top: 41px; transform: translateZ(73px) rotateY(8deg); transform-style: preserve-3d; }
+    .roof-garage .face-top { background: linear-gradient(135deg, #334155 0%, #1E293B 100%); transform: translateZ(5px); border: 2px solid #94A3B8; }
+    .roof-garage .face-front { left: 0; width: 72px; height: 5px; top: calc(106px - 5px); transform-origin: 0 100%; transform: rotateX(-90deg); background: #FFFFFF; }
+    .roof-garage .face-left  { left: 0; top: -5px; width: 106px; height: 5px; transform-origin: 0 100%; transform: rotateZ(90deg) rotateX(-90deg); background: #CBD5E1; }
+
+    .glazing-front {
+      position: absolute;
+      width: 76px;
+      height: 36px;
+      left: 116px;
+      top: calc(144px - 36px);
+      transform-origin: 0 100%;
+      transform: translateZ(27px) rotateX(-90deg);
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.78), rgba(14, 116, 144, 0.92));
+      border: 3px solid #1E293B;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      padding: 2px;
+    }
+    .glazing-front span { background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.35); }
+
+    .garage-door {
+      position: absolute;
+      width: 46px;
+      height: 34px;
+      left: 46px;
+      top: calc(140px - 34px);
+      transform-origin: 0 100%;
+      transform: translateZ(23px) rotateX(-90deg);
+      background: repeating-linear-gradient(180deg, #334155 0 5px, #1E293B 5px 7px);
+      border: 2px solid #0F172A;
+    }
+
+    .driveway-paving {
+      position: absolute;
+      width: 196px;
+      height: 44px;
+      left: 32px;
+      top: 148px;
+      transform: translateZ(10px);
+      background:
+        repeating-linear-gradient(90deg, rgba(255,255,255,0.12) 0 1px, transparent 1px 12px),
+        repeating-linear-gradient(0deg, rgba(255,255,255,0.12) 0 1px, transparent 1px 8px),
+        #64748B;
+      border: 1px solid #94A3B8;
+    }
+
+    .planter-box { width: 58px; height: 12px; left: 118px; top: 150px; transform: translateZ(11px); }
+    .planter-box .face-top { background: #10B981; transform: translateZ(8px); border: 2px solid #E2E8F0; }
+    .planter-box .face-front { left: 0; width: 58px; height: 8px; top: calc(12px - 8px); transform-origin: 0 100%; transform: rotateX(-90deg); background: #CBD5E1; }
+
+    /* ==========================================================================
+       8. OUR SERVICES SECTION (Exact 6 Pillars from Company Profile Page 3)
+       ========================================================================== */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.85rem;
+    }
+
+    .service-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--orange);
+      border-radius: var(--radius);
+      padding: 2rem 1.75rem;
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--navy);
+      border-left-color: var(--orange);
+    }
+
+    .service-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 0.75rem;
+    }
+
+    .service-category {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--orange);
+    }
+
+    .service-icon-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background-color: var(--orange-soft);
+      color: var(--orange);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .service-card h3 {
+      font-size: 1.48rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .service-list {
+      margin-bottom: 1.5rem;
+      flex-grow: 1;
+    }
+
+    .service-list li {
+      font-size: 0.91rem;
+      color: var(--text-muted);
+      padding: 0.34rem 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 0.55rem;
+    }
+
+    .service-list li::before {
+      content: "•";
+      color: var(--orange);
+      font-weight: 800;
+      font-size: 1.15rem;
+      line-height: 1.2;
+    }
+
+    .service-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-weight: 700;
+      font-size: 0.89rem;
+      color: var(--navy);
+      padding-top: 0.9rem;
+      border-top: 1px solid var(--border);
+      transition: var(--transition);
+    }
+
+    .service-cta:hover {
+      color: var(--orange);
+      gap: 0.7rem;
+    }
+
+    /* ==========================================================================
+       9. WHY CHOOSE US + MOVING MACHINERY BANNER
+       ========================================================================== */
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .why-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.6rem;
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .why-check {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--orange);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+      font-weight: 800;
+    }
+
+    .why-card h4 {
+      font-size: 1.2rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .why-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .machinery-ticker {
+      background-color: var(--navy-dark);
+      border-top: 4px solid var(--orange);
+      border-bottom: 4px solid var(--orange);
+      height: 76px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: flex-end;
+    }
+
+    .road-stripes {
+      position: absolute;
+      bottom: 10px;
+      left: 0;
+      width: 200%;
+      height: 3px;
+      background: repeating-linear-gradient(90deg, rgba(255,255,255,0.32) 0 28px, transparent 28px 56px);
+      animation: roadMove 6s linear infinite;
+    }
+
+    @keyframes roadMove {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    .truck-convoy {
+      position: absolute;
+      bottom: 14px;
+      left: -180px;
+      animation: driveAcross 15s linear infinite;
+    }
+
+    @keyframes driveAcross {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(calc(100vw + 240px)); }
+    }
+
+    .ticker-caption {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      text-align: center;
+      align-self: center;
+      color: rgba(255, 255, 255, 0.88);
+      font-family: var(--font-display);
+      letter-spacing: 0.14em;
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      pointer-events: none;
+      padding: 0 1rem;
+    }
+
+    /* ==========================================================================
+       10. OUR WORK / PORTFOLIO GALLERY (All 11 Attached Field Photos + Designs)
+       ========================================================================== */
+    .filter-controls {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .filter-btn {
+      padding: 0.58rem 1.25rem;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: #FFFFFF;
+      color: var(--navy);
+      font-weight: 600;
+      font-size: 0.86rem;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background-color: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.85rem;
+    }
+
+    .project-card {
+      background: #FFFFFF;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-card.hidden {
+      display: none;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .project-thumb {
+      position: relative;
+      height: 230px;
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+      overflow: hidden;
+    }
+
+    .project-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .project-card:hover .project-thumb img {
+      transform: scale(1.06);
+    }
+
+    .project-tag {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      padding: 0.28rem 0.7rem;
+      border-radius: 4px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      background-color: var(--navy);
+      color: #FFFFFF;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    .project-tag.orange {
+      background-color: var(--orange);
+    }
+
+    .project-body {
+      padding: 1.4rem;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-meta {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--orange);
+      margin-bottom: 0.35rem;
+    }
+
+    .project-body h3 {
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .project-body p {
+      font-size: 0.89rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       11. COMPANY INFORMATION, CONTACT & QUOTE FORM
+       ========================================================================== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 2.75rem;
+      align-items: start;
+    }
+
+    .company-info-card {
+      background-color: var(--navy);
+      color: #FFFFFF;
+      padding: 2.25rem;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-md);
+      border-top: 5px solid var(--orange);
+    }
+
+    .company-info-card h3 {
+      color: #FFFFFF;
+      font-size: 1.85rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .reg-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 1.8rem;
+      font-size: 0.87rem;
+    }
+
+    .reg-table tr {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .reg-table td {
+      padding: 0.65rem 0;
+      vertical-align: top;
+    }
+
+    .reg-table td:first-child {
+      color: #94A3B8;
+      font-weight: 600;
+      width: 42%;
+      padding-right: 0.75rem;
+    }
+
+    .reg-table td:last-child {
+      color: #FFFFFF;
+      font-weight: 500;
+    }
+
+    .contact-detail-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .contact-detail {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.85rem;
+    }
+
+    .contact-icon-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 7px;
+      background: rgba(238, 86, 18, 0.2);
+      color: var(--orange);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-detail strong {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #94A3B8;
+    }
+
+    .contact-detail a,
+    .contact-detail span {
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: #FFFFFF;
+      word-break: break-word;
+    }
+
+    .quote-form-card {
+      background: #FFFFFF;
+      padding: 2.35rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+
+    .quote-form-card h3 {
+      font-size: 1.85rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .quote-form-card > p {
+      color: var(--text-muted);
+      font-size: 0.93rem;
+      margin-bottom: 1.65rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.1rem;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+
+    .form-group.full {
+      grid-column: 1 / -1;
+    }
+
+    .form-group label {
+      font-size: 0.83rem;
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.8rem 0.95rem;
+      border: 1.5px solid var(--border);
+      border-radius: 6px;
+      font-family: var(--font-body);
+      font-size: 0.94rem;
+      color: var(--text-main);
+      background-color: #FAFCFF;
+      transition: var(--transition);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--orange);
+      background-color: #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(238, 86, 18, 0.14);
+    }
+
+    .form-feedback {
+      margin-top: 1rem;
+      padding: 1rem;
+      border-radius: 6px;
+      background-color: #ECFDF5;
+      border: 1px solid #10B981;
+      color: #065F46;
+      font-size: 0.89rem;
+      display: none;
+    }
+
+    /* ==========================================================================
+       12. FOOTER & FLOATING WHATSAPP WIDGET
+       ========================================================================== */
+    .footer {
+      background-color: var(--navy-dark);
+      color: #CBD5E1;
+      padding: 4.25rem 0 1.65rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr 1fr 1.15fr;
+      gap: 2.25rem;
+      padding-bottom: 2.75rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-logo svg {
+      height: 68px;
+      width: auto;
+      margin-bottom: 0.95rem;
+    }
+
+    .footer h4 {
+      color: #FFFFFF;
+      font-size: 1.12rem;
+      margin-bottom: 1rem;
+      letter-spacing: 0.06em;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.55rem;
+    }
+
+    .footer-links a {
+      font-size: 0.9rem;
+      color: #94A3B8;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: var(--orange);
+      padding-left: 4px;
+    }
+
+    .footer-bottom {
+      padding-top: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      font-size: 0.83rem;
+      color: #94A3B8;
+    }
+
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .wa-tooltip {
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 0.5rem 0.95rem;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      border-left: 3px solid var(--orange);
+      opacity: 0;
+      transform: translateX(10px);
+      transition: var(--transition);
+      pointer-events: none;
+    }
+
+    .whatsapp-float:hover .wa-tooltip {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .wa-btn {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background-color: #25D366;
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 24px rgba(37, 211, 102, 0.42);
+      transition: var(--transition);
+      position: relative;
+    }
+
+    .wa-btn::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 2px solid #25D366;
+      animation: waPulse 2.2s infinite;
+    }
+
+    @keyframes waPulse {
+      0% { transform: scale(1); opacity: 0.8; }
+      100% { transform: scale(1.42); opacity: 0; }
+    }
+
+    .wa-btn:hover {
+      transform: scale(1.08);
+      background-color: #20BD5A;
+    }
+
+    /* ==========================================================================
+       13. MOBILE & TABLET RESPONSIVENESS
+       ========================================================================== */
+    @media (max-width: 1024px) {
+      .services-grid,
+      .projects-grid,
+      .values-grid,
+      .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .about-grid,
+      .build-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .section {
+        padding: 3.75rem 0;
+      }
+
+      .top-bar {
+        display: none;
+      }
+
+      .mobile-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: #FFFFFF;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 1.25rem;
+        gap: 0.9rem;
+        border-bottom: 3px solid var(--orange);
+        box-shadow: var(--shadow-md);
+        display: none;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 3.75rem 0 6.5rem;
+      }
+
+      .video-ctrl-btn {
+        display: none;
+      }
+
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .stat-card {
+        padding: 1.45rem 0.9rem;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .vision-mission-cards,
+      .values-grid,
+      .services-grid,
+      .why-grid,
+      .projects-grid,
+      .form-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about-reg-badge {
+        position: static;
+        margin-top: 1rem;
+      }
+
+      .viewport-3d {
+        height: 295px;
+      }
+
+      .company-info-card,
+      .quote-form-card {
+        padding: 1.5rem;
+      }
+
+      .wa-tooltip {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========================================================================
+       INLINE VECTOR LOGO DEFINITIONS (Light & Dark Variants)
+       ======================================================================== -->
+  <svg style="display:none;" aria-hidden="true">
+    <symbol id="damchi-logo-light" viewBox="0 0 320 260">
+      <path d="M88 18 H148 C184 18 206 42 206 78 C206 114 184 138 148 138 H88 V18 Z M118 44 V112 H144 C164 112 176 99 176 78 C176 57 164 44 144 44 H118 Z" fill="#0D2240"/>
+      <path d="M180 42 A54 54 0 1 0 228 135" fill="none" stroke="#FFFFFF" stroke-width="10"/>
+      <path d="M233 75 C222 57 205 47 185 47 C154 47 134 70 134 99 C134 112 138 123 146 132 L162 110 C158 106 157 102 157 98 C157 81 168 69 185 69 C196 69 205 74 211 83 L233 75 Z" fill="#4D555E"/>
+      <path d="M214 115 C208 124 198 129 186 129 C180 129 174 127 170 124 L156 144 C165 150 175 153 187 153 C207 153 224 143 234 126 L214 115 Z" fill="#4D555E"/>
+      <polygon points="175,88 197,88 153,154 131,154" fill="#EE5612"/>
+      <text x="160" y="196" text-anchor="middle" font-family="'Barlow Condensed', Arial, sans-serif" font-weight="800" font-size="46" letter-spacing="4" fill="#0D2240">DAMCHI</text>
+      <polygon points="113,183 121,196 105,196" fill="#EE5612"/>
+      <circle cx="249" cy="158" r="5" fill="#EE5612"/>
+      <line x1="42" y1="207" x2="278" y2="207" stroke="#0D2240" stroke-width="2.5"/>
+      <text x="160" y="230" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-weight="700" font-size="18.5" letter-spacing="6.5" fill="#EE5612">TERRA WORKS</text>
+      <text x="160" y="249" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-weight="700" font-size="11.5" letter-spacing="4.2" fill="#0D2240">INVESTMENTS PVT LTD</text>
+    </symbol>
+
+    <symbol id="damchi-logo-dark" viewBox="0 0 320 260">
+      <path d="M88 18 H148 C184 18 206 42 206 78 C206 114 184 138 148 138 H88 V18 Z M118 44 V112 H144 C164 112 176 99 176 78 C176 57 164 44 144 44 H118 Z" fill="#FFFFFF"/>
+      <path d="M233 75 C222 57 205 47 185 47 C154 47 134 70 134 99 C134 112 138 123 146 132 L162 110 C158 106 157 102 157 98 C157 81 168 69 185 69 C196 69 205 74 211 83 L233 75 Z" fill="#94A3B8"/>
+      <path d="M214 115 C208 124 198 129 186 129 C180 129 174 127 170 124 L156 144 C165 150 175 153 187 153 C207 153 224 143 234 126 L214 115 Z" fill="#94A3B8"/>
+      <polygon points="175,88 197,88 153,154 131,154" fill="#EE5612"/>
+      <text x="160" y="196" text-anchor="middle" font-family="'Barlow Condensed', Arial, sans-serif" font-weight="800" font-size="46" letter-spacing="4" fill="#FFFFFF">DAMCHI</text>
+      <polygon points="113,183 121,196 105,196" fill="#EE5612"/>
+      <circle cx="249" cy="158" r="5" fill="#EE5612"/>
+      <line x1="42" y1="207" x2="278" y2="207" stroke="#FFFFFF" stroke-width="2.5"/>
+      <text x="160" y="230" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-weight="700" font-size="18.5" letter-spacing="6.5" fill="#EE5612">TERRA WORKS</text>
+      <text x="160" y="249" text-anchor="middle" font-family="'Inter', Arial, sans-serif" font-weight="700" font-size="11.5" letter-spacing="4.2" fill="#E2E8F0">INVESTMENTS PVT LTD</text>
+    </symbol>
+  </svg>
+
+  <!-- ========================================================================
+       TOP UTILITY BAR
+       ======================================================================== -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-info">
+        <span class="top-bar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          8485 Adelaide Park, Zimbabwe
+        </span>
+        <a href="mailto:damchiterraworks@gmail.com" class="top-bar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          damchiterraworks@gmail.com
+        </a>
+      </div>
+      <div class="top-bar-info">
+        <a href="https://wa.me/263713176105?text=Hello%20Damchi%20Terra%20Works%20(Private)%20Limited%2C%20I%20would%20like%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer" class="top-bar-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          WhatsApp Quotes: +263 713 176 105
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       STICKY HEADER NAVIGATION
+       ======================================================================== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-logo" aria-label="Damchi Terra Works Home">
+        <svg viewBox="0 0 320 260"><use href="#damchi-logo-light"/></svg>
+      </a>
+
+      <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#approach">3D Build &amp; Approach</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Our Work</a>
+        <a href="#contact">Contact</a>
+        <a href="https://wa.me/263713176105?text=Hello%20Damchi%20Terra%20Works%20(Private)%20Limited%2C%20I%20would%20like%20to%20request%20a%20construction%20quote." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          Get a Quote
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========================================================================
+       1. HERO SECTION WITH BACKGROUND CONSTRUCTION VIDEO & HIGH-CONTRAST SCRIM
+       ======================================================================== -->
+  <section id="home" class="hero">
+    <!-- Fallback animated image underneath -->
+    <div class="hero-fallback-bg" aria-hidden="true"></div>
+
+    <!-- Live Construction Site & Machinery Video Background
+         Optional: Save your own site video as videos/hero-site.mp4 and add <source src="videos/hero-site.mp4" type="video/mp4"> first -->
+    <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="auto" poster="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=80">
+      <source src="https://videos.pexels.com/video-files/1197801/1197801-hd_1280_720_25fps.mp4" type="video/mp4" />
+    </video>
+
+    <!-- High-Contrast Directional Navy Scrim -->
+    <div class="hero-scrim" aria-hidden="true"></div>
+
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-badge">Damchi Terra Works (Private) Limited • Reg. 121207A0262026</div>
+        <h1>Civil &amp; Construction <span>Engineering</span> Under One Roof.</h1>
+        <p class="hero-subtitle">
+          A registered Zimbabwean civil and construction engineering firm bringing design consultancy, contracting, project management, construction delivery, and material supply together—giving you one accountable partner from first sketch to final handover.
+        </p>
+
+        <div class="hero-disciplines">
+          <span class="discipline-tag">Consultancy</span>
+          <span class="discipline-tag">Contracting</span>
+          <span class="discipline-tag">Project Management</span>
+          <span class="discipline-tag">Construction</span>
+          <span class="discipline-tag">Material Supply</span>
+        </div>
+
+        <div class="hero-actions">
+          <a href="https://wa.me/263713176105?text=Hello%20Damchi%20Terra%20Works%20(Private)%20Limited%2C%20I%20would%20like%20to%20request%20a%20construction%20quote." target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Request a Quote on WhatsApp
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+          </a>
+          <a href="#projects" class="btn btn-outline-light">View Our Work</a>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" class="video-ctrl-btn" id="videoToggleBtn" aria-label="Pause background video">
+      <span id="videoToggleIcon">❚❚</span>
+      <span id="videoToggleText">Pause Video</span>
+    </button>
+  </section>
+
+  <!-- Floating Company Metrics -->
+  <div class="container stats-wrapper">
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-number"><span class="counter" data-target="6">0</span></div>
+        <div class="stat-label">Core Engineering Pillars</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number"><span class="counter" data-target="100">0</span><span>%</span></div>
+        <div class="stat-label">Transparent BOQ Costing</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number"><span class="counter" data-target="5">0</span><span>-Step</span></div>
+        <div class="stat-label">Quality Delivery Process</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number"><span class="counter" data-target="1">0</span><span>-Stop</span></div>
+        <div class="stat-label">Design to Handover Partner</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       2. ABOUT US, VISION, MISSION & CORE VALUES (Company Profile Page 2)
+       ======================================================================== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-media">
+          <div class="about-img-main">
+            <img src="images/road-roller.jpg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=80';"
+                 alt="Damchi Terra Works Ammann roller compaction during road construction"
+                 loading="lazy" />
+          </div>
+          <div class="about-reg-badge">
+            <strong>Chapter 24:31</strong>
+            <span>Registered Zimbabwean Entity • Reg. 121207A0262026</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="eyebrow">01 • About Us</div>
+          <h2 class="section-title">Practical, Disciplined &amp; Engineering-Led</h2>
+          <p class="section-desc" style="margin-bottom: 1rem;">
+            <strong>Damchi Terra Works (Private) Limited</strong> is a registered civil and construction engineering company incorporated in Zimbabwe under the Companies and Other Business Entities Act [Chapter 24:31]. We bring design consultancy, construction delivery, and material supply together under one roof—giving clients a single, accountable partner from the first sketch to final handover.
+          </p>
+          <p class="section-desc">
+            We serve homeowners, private developers, businesses, institutions, and public-sector clients on projects ranging from residential buildings to roads and general civil works. Our approach is built on sound engineering, clear communication, transparent costing, and strict adherence to quality, safety, and timelines.
+          </p>
+
+          <div class="vision-mission-cards">
+            <div class="vm-card navy">
+              <h4>Our Vision</h4>
+              <p>To be a trusted leader in civil and construction engineering, recognised for quality workmanship, sound design and dependable delivery that improves the places where people live and work.</p>
+            </div>
+            <div class="vm-card light">
+              <h4>Our Mission</h4>
+              <p>To deliver integrated consultancy, construction and material supply solutions that meet our clients' needs on time, within budget and to specification, with integrity, safety and care for the environment.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="core-values-wrap">
+        <div class="eyebrow">Our Core Values</div>
+        <h3 style="font-size: 2rem;">Principles That Guide Every Site</h3>
+        <div class="values-grid">
+          <div class="value-box">
+            <div class="value-square"></div>
+            <div>
+              <h4>Integrity</h4>
+              <p>Honest dealings and transparent costing.</p>
+            </div>
+          </div>
+          <div class="value-box">
+            <div class="value-square"></div>
+            <div>
+              <h4>Quality</h4>
+              <p>Workmanship that meets the specification.</p>
+            </div>
+          </div>
+          <div class="value-box">
+            <div class="value-square"></div>
+            <div>
+              <h4>Safety</h4>
+              <p>A safe site for our people and the public.</p>
+            </div>
+          </div>
+          <div class="value-box">
+            <div class="value-square"></div>
+            <div>
+              <h4>Professionalism</h4>
+              <p>Accountable, responsive and reliable.</p>
+            </div>
+          </div>
+          <div class="value-box">
+            <div class="value-square"></div>
+            <div>
+              <h4>Innovation</h4>
+              <p>Practical, efficient design and methods.</p>
+            </div>
+          </div>
+          <div class="value-box">
+            <div class="value-square"></div>
+            <div>
+              <h4>Client Focus</h4>
+              <p>Your brief, budget and timeline come first.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       3. OUR APPROACH & INTERACTIVE 3D HOUSE CONSTRUCTION SIMULATOR
+       ======================================================================== -->
+  <section id="approach" class="section build-process-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="eyebrow">03 • Our Approach &amp; 3D Build Sequence</div>
+        <h2 class="section-title">From First Sketch to Final Handover</h2>
+        <p class="section-desc">
+          Scroll down, click any phase, or drag the interactive 3D house model to inspect how we take your project through all five stages of engineering and construction.
+        </p>
+      </div>
+
+      <div class="build-grid">
+        <div class="build-steps" id="buildSteps">
+          <div class="build-step-item active" data-step="1">
+            <div class="step-num">1</div>
+            <div class="step-content">
+              <h4>Consultation &amp; Brief • Site Earthworks</h4>
+              <p>We listen, visit the site, define scope, budget &amp; timeline—then clear and grade the earth pad.</p>
+            </div>
+          </div>
+          <div class="build-step-item" data-step="2">
+            <div class="step-num">2</div>
+            <div class="step-content">
+              <h4>Design &amp; Documentation • Foundation Slab</h4>
+              <p>Architectural &amp; structural drawings prepared for approval, followed by reinforced concrete footings &amp; slab.</p>
+            </div>
+          </div>
+          <div class="build-step-item" data-step="3">
+            <div class="step-num">3</div>
+            <div class="step-content">
+              <h4>Planning &amp; Costing • Structural Masonry</h4>
+              <p>Bills of quantities, work programme &amp; procurement—erecting walls, garage wing &amp; stone columns.</p>
+            </div>
+          </div>
+          <div class="build-step-item" data-step="4">
+            <div class="step-num">4</div>
+            <div class="step-content">
+              <h4>Construction &amp; Supervision • Roof &amp; Glazing</h4>
+              <p>Quality-controlled works with continuous site supervision—skillion roofing, glazing &amp; shutter doors.</p>
+            </div>
+          </div>
+          <div class="build-step-item" data-step="5">
+            <div class="step-num">5</div>
+            <div class="step-content">
+              <h4>Handover &amp; Support • Paving &amp; Landscaping</h4>
+              <p>Interlocking driveway paving, planters, final inspection, completion &amp; follow-up on defects.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="scene-3d-card">
+          <div class="build-progress-header">
+            <span id="stageLabel">PHASE 01: SITE CLEARING &amp; EARTHWORKS PAD</span>
+            <span id="stagePercent">20% COMPLETE</span>
+          </div>
+          <div class="build-progress-bar">
+            <div class="build-progress-fill" id="buildProgressFill"></div>
+          </div>
+
+          <div class="camera-controls">
+            <div class="cam-btn-group">
+              <button type="button" class="cam-btn active" data-cam="iso">3D Isometric</button>
+              <button type="button" class="cam-btn" data-cam="front">Front View</button>
+              <button type="button" class="cam-btn" data-cam="aerial">Aerial Plan</button>
+              <button type="button" class="cam-btn" id="autoOrbitBtn">Auto-Spin: Off</button>
+            </div>
+            <span class="drag-hint">Drag / Touch to Rotate 360°</span>
+          </div>
+
+          <div class="viewport-3d" id="viewport3d" aria-label="Interactive 3D house being constructed step by step">
+            <div class="world-3d" id="world3d">
+              <div class="stage-3d visible" data-layer="1">
+                <div class="box-3d ground-base">
+                  <div class="face face-top"></div>
+                  <div class="face face-front"></div>
+                  <div class="face face-back"></div>
+                  <div class="face face-left"></div>
+                  <div class="face face-right"></div>
+                </div>
+                <div class="box-3d gravel-pad">
+                  <div class="face face-top"></div>
+                </div>
+              </div>
+
+              <div class="stage-3d" data-layer="2">
+                <div class="box-3d foundation-slab">
+                  <div class="face face-top"></div>
+                  <div class="face face-front"></div>
+                  <div class="face face-back"></div>
+                  <div class="face face-left"></div>
+                  <div class="face face-right"></div>
+                </div>
+              </div>
+
+              <div class="stage-3d" data-layer="3">
+                <div class="box-3d main-walls">
+                  <div class="face face-top"></div>
+                  <div class="face face-front"></div>
+                  <div class="face face-back"></div>
+                  <div class="face face-left"></div>
+                  <div class="face face-right"></div>
+                </div>
+                <div class="box-3d garage-wing">
+                  <div class="face face-top"></div>
+                  <div class="face face-front"></div>
+                  <div class="face face-back"></div>
+                  <div class="face face-left"></div>
+                </div>
+                <div class="box-3d stone-pillar">
+                  <div class="face face-top"></div>
+                  <div class="face face-front"></div>
+                  <div class="face face-right"></div>
+                  <div class="face face-left"></div>
+                </div>
+              </div>
+
+              <div class="stage-3d" data-layer="4">
+                <div class="box-3d roof-main">
+                  <div class="face face-top"></div>
+                  <div class="face face-front"></div>
+                  <div class="face face-right"></div>
+                </div>
+                <div class="box-3d roof-garage">
+                  <div class="face face-top"></div>
+                  <div class="face face-front"></div>
+                  <div class="face face-left"></div>
+                </div>
+                <div class="glazing-front">
+                  <span></span><span></span><span></span>
+                </div>
+                <div class="garage-door"></div>
+              </div>
+
+              <div class="stage-3d" data-layer="5">
+                <div class="driveway-paving"></div>
+                <div class="box-3d planter-box">
+                  <div class="face face-top"></div>
+                  <div class="face face-front"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       4. OUR SERVICES (Exact 6 Pillars from Company Profile Page 3)
+       ======================================================================== -->
+  <section id="services" class="section section-light">
+    <div class="container">
+      <div class="section-header center">
+        <div class="eyebrow">02 • Our Services</div>
+        <h2 class="section-title">Integrated Engineering, Construction &amp; Supply</h2>
+        <p class="section-desc">
+          We offer a complete range of engineering consultancy, construction, and material supply services, delivered by one coordinated team.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-top-row">
+            <div class="service-category">Consultancy</div>
+            <div class="service-icon-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+          </div>
+          <h3>Structural Drawings &amp; Designs</h3>
+          <ul class="service-list">
+            <li>Analysis and design of foundations, frames, slabs and roofs</li>
+            <li>Reinforced concrete, steel and masonry design</li>
+            <li>Detailed structural drawings, schedules and specifications</li>
+            <li>Drawings prepared for approval and construction</li>
+          </ul>
+          <a href="https://wa.me/263713176105?text=Hello%20Damchi%20Terra%20Works%20(Private)%20Limited%2C%20I%20would%20like%20a%20quote%20for%20Structural%20Drawings%20%26%20Designs." target="_blank" rel="noopener noreferrer" class="service-cta">
+            Request Quote via WhatsApp →
+          </a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top-row">
+            <div class="service-category">Consultancy</div>
+            <div class="service-icon-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20"/><path d="M5 20V8l7-5 7 5v12"/><path d="M9 20v-6h6v6"/></svg>
+            </div>
+          </div>
+          <h3>Architectural Drawings &amp; Designs</h3>
+          <ul class="service-list">
+            <li>Concept design and space planning</li>
+            <li>Residential, commercial and institutional building plans</li>
+            <li>Working drawings, elevations, sections and details</li>
+            <li>3D visualisations and council submission drawings</li>
+          </ul>
+          <a href="https://wa.me/263713176105?text=Hello%20Damchi%20Terra%20Works%20(Private)%20Limited%2C%20I%20would%20like%20a%20quote%20for%20Architectural%20Drawings%20%26%203D%20Designs." target="_blank" rel="noopener noreferrer" class="service-cta">
+            Request Quote via WhatsApp →
+          </a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top-row">
+            <div class="service-category">Contracting</div>
+            <div class="service-icon-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/></svg>
+            </div>
+          </div>
+          <h3>Contracting Services</h3>
+          <ul class="service-list">
+            <li>Building and civil works undertaken on contract</li>
+            <li>Roads, drainage, earthworks and external works</li>
+            <li>Residential, commercial and industrial buildings</li>
+            <li>Renovations, extensions and rehabilitation</li>
+          </ul>
+          <a href="https://wa.me/263713176105?text=Hello%20Damchi%20Terra%20Works%20(Private)%20Limited%2C%20I%20would%20like%20a%20quote%20for%20Contracting%20Services." target="_blank" rel="noopener noreferrer" class="service-cta">
+            Request Quote via WhatsApp →
+          </a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top-row">
+            <div class="service-category">Management</div>
+            <div class="service-icon-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+          </div>
+          <h3>Project Management</h3>
+          <ul class="service-list">
+            <li>Planning, programming and cost control</li>
+            <li>Site supervision and quality assurance</li>
+            <li>Coordination of contractors and suppliers</li>
+            <li>Progress reporting, safety management and handover</li>
+          </ul>
+          <a href="https://wa.me/263713176105?text=Hello%20Damchi%20Terra%20Works%20(Private)%20Limited%2C%20I%20would%20like%20a%20quote%20for%20Project%20Management." target="_blank" rel="noopener noreferrer" class="service-cta">
+            Request Quote via WhatsApp →
+          </a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top-row">
+            <div class="service-category">Construction</div>
+            <div class="service-icon-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19L8 5M16 5l4 14M12 6v3M12 12v3M12 18v2"/></svg>
+            </div>
+          </div>
+          <h3>Construction Services</h3>
+          <ul class="service-list">
+            <li>Site clearance, excavation and earthworks</li>
+            <li>Foundations, structures, brickwork, roofing and finishes</li>
+            <li>Road layerworks, compaction and bituminous surfacing</li>
+            <li>Paving, drainage and landscaping</li>
+          </ul>
+          <a href="https://wa.me/263713176105?text=Hello%20Damchi%20Terra%20Works%20(Private)%20Limited%2C%20I%20would%20like%20a%20quote%20for%20Construction%20Services." target="_blank" rel="noopener noreferrer" class="service-cta">
+            Request Quote via WhatsApp →
+          </a>
+        </article>
+
+        <article class="service-card">
+          <div class="service-top-row">
+            <div class="service-category">Supply</div>
+            <div class="service-icon-badge" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="6" width="15" height="10" rx="1"/><path d="M16 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="19" cy="18" r="2"/></svg>
+            </div>
+          </div>
+          <h3>Material Supply</h3>
+          <ul class="service-list">
+            <li>Building and civil engineering materials</li>
+            <li>Aggregates, sand, cement, bricks and blocks</li>
+            <li>Reliable sourcing and timely delivery to site</li>
+            <li>Supply to our own projects and to third-party clients</li>
+          </ul>
+          <a href="https://wa.me/263713176105?text=Hello%20Damchi%20Terra%20Works%20(Private)%20Limited%2C%20I%20would%20like%20a%20quote%20for%20Material%20Supply." target="_blank" rel="noopener noreferrer" class="service-cta">
+            Request Quote via WhatsApp →
+          </a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       5. WHY CHOOSE US (Exact 6 Points from Company Profile Page 4)
+       ======================================================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header center">
+        <div class="eyebrow">04 • Why Choose Us</div>
+        <h2 class="section-title">Single-Point Accountability &amp; Engineering Rigor</h2>
+      </div>
+
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-check">✓</div>
+          <div>
+            <h4>One-Stop Solution</h4>
+            <p>Design, construction, project management and materials under one roof.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <div class="why-check">✓</div>
+          <div>
+            <h4>Engineering-Led</h4>
+            <p>Decisions guided by sound structural and civil engineering practice.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <div class="why-check">✓</div>
+          <div>
+            <h4>Transparent Costing</h4>
+            <p>Clear bills of quantities and no hidden charges.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <div class="why-check">✓</div>
+          <div>
+            <h4>On-Time Delivery</h4>
+            <p>Realistic programmes that are tracked and reported.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <div class="why-check">✓</div>
+          <div>
+            <h4>Quality Assurance</h4>
+            <p>Inspection and supervision at every stage of the works.</p>
+          </div>
+        </div>
+        <div class="why-card">
+          <div class="why-check">✓</div>
+          <div>
+            <h4>Safety &amp; Compliance</h4>
+            <p>Adherence to regulations, standards and safe site practice.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Animated Moving Dump Truck Banner -->
+  <div class="machinery-ticker" aria-hidden="true">
+    <div class="road-stripes"></div>
+    <svg class="truck-convoy" width="130" height="46" viewBox="0 0 130 46" fill="none">
+      <polygon points="12,10 78,10 78,30 18,30" fill="#EE5612"/>
+      <path d="M82 14 H106 L118 24 V32 H82 V14 Z" fill="#FFFFFF"/>
+      <polygon points="88,17 103,17 111,23 88,23" fill="#0D2240"/>
+      <rect x="14" y="30" width="104" height="5" fill="#94A3B8"/>
+      <circle cx="32" cy="37" r="7" fill="#1E293B" stroke="#CBD5E1" stroke-width="2"/>
+      <circle cx="56" cy="37" r="7" fill="#1E293B" stroke="#CBD5E1" stroke-width="2"/>
+      <circle cx="102" cy="37" r="7" fill="#1E293B" stroke="#CBD5E1" stroke-width="2"/>
+    </svg>
+    <div class="ticker-caption">Damchi Terra Works (Private) Limited — Active Across Zimbabwe</div>
+  </div>
+
+  <!-- ========================================================================
+       6. OUR WORK / FIELD PORTFOLIO GALLERY (All 11 Attached Photos + Designs)
+       ======================================================================== -->
+  <section id="projects" class="section section-light">
+    <div class="container">
+      <div class="section-header center">
+        <div class="eyebrow">05 • Our Work</div>
+        <h2 class="section-title">Completed Field Works &amp; Engineering Portfolio</h2>
+        <p class="section-desc">
+          A verified showcase of our road construction, bituminous surfacing, civil kerbing, multi-storey structural works, steel reinforcement, and architectural visualisations.
+        </p>
+      </div>
+
+      <div class="filter-controls" role="group" aria-label="Filter projects by category">
+        <button type="button" class="filter-btn active" data-filter="all">All Works (12)</button>
+        <button type="button" class="filter-btn" data-filter="roads">Roadworks &amp; Surfacing</button>
+        <button type="button" class="filter-btn" data-filter="civil">Structural &amp; Civil</button>
+        <button type="button" class="filter-btn" data-filter="design">3D Design &amp; Plans</button>
+      </div>
+
+      <div class="projects-grid">
+        <!-- 1. Road Roller Compaction -->
+        <article class="project-card" data-category="roads">
+          <div class="project-thumb">
+            <img src="images/road-roller.jpg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=900&q=80';"
+                 alt="Ammann vibratory roller compacting roadbed layerworks" loading="lazy" />
+            <span class="project-tag">Compaction</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Roadworks • Layerworks &amp; Compaction</div>
+            <h3>Roadbed Layerworks &amp; Roller Compaction</h3>
+            <p>Heavy vibratory roller compaction of prepared sub-base and gravel roadbed layerworks to achieve specified engineering density.</p>
+          </div>
+        </article>
+
+        <!-- 2. Motor Grader Layerworks -->
+        <article class="project-card" data-category="roads">
+          <div class="project-thumb">
+            <img src="images/motor-grader.jpg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=80';"
+                 alt="Motor grader shaping and levelling roadbed layerworks" loading="lazy" />
+            <span class="project-tag orange">Earthworks</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Earthworks • Road Formation</div>
+            <h3>Motor Grading &amp; Road Shaping</h3>
+            <p>Precision motor grader blading, crowning, and level shaping of crushed aggregate base layers along active road corridors.</p>
+          </div>
+        </article>
+
+        <!-- 3. Water Bowser Moisture Conditioning -->
+        <article class="project-card" data-category="roads">
+          <div class="project-thumb">
+            <img src="images/water-bowser.jpg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=900&q=80';"
+                 alt="Water bowser spraying roadbed for compaction moisture conditioning" loading="lazy" />
+            <span class="project-tag">Plant &amp; Prep</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Roadworks • Compaction Prep</div>
+            <h3>Moisture Conditioning &amp; Dust Suppression</h3>
+            <p>Dedicated water bowser spraying calibrated moisture across road layerworks prior to vibratory rolling for optimum compaction.</p>
+          </div>
+        </article>
+
+        <!-- 4. Bituminous Prime Coat -->
+        <article class="project-card" data-category="roads">
+          <div class="project-thumb">
+            <img src="images/bituminous-prime.jpg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?auto=format&fit=crop&w=900&q=80';"
+                 alt="Bituminous tack and prime coat applied to prepared road base" loading="lazy" />
+            <span class="project-tag orange">Bituminous Works</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Road Surfacing • Prime Coat</div>
+            <h3>Bituminous Prime Coat Application</h3>
+            <p>Uniform application of hot bituminous tack and prime coat onto a swept, compacted base course ahead of aggregate surfacing.</p>
+          </div>
+        </article>
+
+        <!-- 5. Surfacing Crew in PPE -->
+        <article class="project-card" data-category="roads">
+          <div class="project-thumb">
+            <img src="images/bituminous-crew.jpg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1590486803833-1c5dc8ddd4c8?auto=format&fit=crop&w=900&q=80';"
+                 alt="Damchi road surfacing crew in full orange and hi-vis PPE working on road" loading="lazy" />
+            <span class="project-tag">Field Crew</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Surfacing Team • PPE Compliant</div>
+            <h3>Asphalt &amp; Bituminous Surfacing Crew</h3>
+            <p>Trained surfacing crew in full safety PPE executing joint sealing, aggregate dressing, and final surface finishing under traffic control.</p>
+          </div>
+        </article>
+
+        <!-- 6. Chip and Spray Surfacing -->
+        <article class="project-card" data-category="roads">
+          <div class="project-thumb">
+            <img src="images/chip-and-spray.jpg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1515162816999-a0c47dc192f7?auto=format&fit=crop&w=900&q=80';"
+                 alt="Crushed stone chip-and-spray surfacing along residential road" loading="lazy" />
+            <span class="project-tag orange">Double Seal</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Residential Road • Chip &amp; Spray</div>
+            <h3>Chip-and-Spray Aggregate Surfacing</h3>
+            <p>High-durability crushed stone chip-and-spray surfacing providing skid-resistant, weatherproof access through residential suburbs.</p>
+          </div>
+        </article>
+
+        <!-- 7. Precast Kerbing & Markings -->
+        <article class="project-card" data-category="civil">
+          <div class="project-thumb">
+            <img src="images/kerb-painting.jpg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1590486803833-1c5dc8ddd4c8?auto=format&fit=crop&w=900&q=80';"
+                 alt="Worker painting black and white precast concrete road kerbs along curve" loading="lazy" />
+            <span class="project-tag">Civil Kerbing</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Civil Works • Road Furniture</div>
+            <h3>Precast Kerbing &amp; Safety Markings</h3>
+            <p>Precision alignment of precast concrete road kerbs along curved junctions finished with alternating black-and-white safety markings.</p>
+          </div>
+        </article>
+
+        <!-- 8. Multi-Storey Building with Mobile Crane -->
+        <article class="project-card" data-category="civil">
+          <div class="project-thumb">
+            <img src="images/multistorey-crane.jpg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1587582423116-ec07293f0395?auto=format&fit=crop&w=900&q=80';"
+                 alt="Three-storey structural concrete and brick masonry complex with P&H mobile crane" loading="lazy" />
+            <span class="project-tag orange">Structural Build</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Contracting • Multi-Storey Complex</div>
+            <h3>Multi-Storey Build &amp; Crane Operations</h3>
+            <p>Three-storey reinforced concrete frame and brick masonry complex supported by on-site P&amp;H mobile crane hoisting and steel formwork.</p>
+          </div>
+        </article>
+
+        <!-- 9. Reinforced Columns & Upper Ring Beam Masonry -->
+        <article class="project-card" data-category="civil">
+          <div class="project-thumb">
+            <img src="images/multistorey-masonry.jpg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80';"
+                 alt="Multi-storey structural brickwork, reinforced columns and upper ring beam construction" loading="lazy" />
+            <span class="project-tag">Masonry &amp; Frame</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Construction • Structural Supervision</div>
+            <h3>Reinforced Columns &amp; Ring Beam Masonry</h3>
+            <p>Continuous site supervision of load-bearing brickwork, concrete column casting, and roof-level ring beam reinforcement.</p>
+          </div>
+        </article>
+
+        <!-- 10. Suspended Slab & Beam Steel Rebar -->
+        <article class="project-card" data-category="civil">
+          <div class="project-thumb">
+            <img src="images/rebar-slab.jpg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=900&q=80';"
+                 alt="High-tensile deformed steel rebar mesh and continuous beam cage on deck formwork" loading="lazy" />
+            <span class="project-tag orange">Steel Fixing</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Structural Engineering • Suspended Slabs</div>
+            <h3>Suspended Slab &amp; Beam Rebar Fixing</h3>
+            <p>High-tensile deformed steel rebar mesh and stirrup beam cages tied accurately on deck formwork prior to structural concrete pour.</p>
+          </div>
+        </article>
+
+        <!-- 11. Deep Foundation Pit Rebar Cage -->
+        <article class="project-card" data-category="civil">
+          <div class="project-thumb">
+            <img src="images/foundation-rebar-pit.jpg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1581094288338-2314dddb7ece?auto=format&fit=crop&w=900&q=80';"
+                 alt="Excavated deep foundation pit with double-mat steel reinforcement cage on concrete blinding" loading="lazy" />
+            <span class="project-tag">Substructure</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Foundation Engineering • Pad Footings</div>
+            <h3>Deep Pad Footing &amp; Reinforced Pit Cage</h3>
+            <p>Deep excavation with blinding concrete and double-mat structural steel reinforcement cage engineered for heavy substructure loads.</p>
+          </div>
+        </article>
+
+        <!-- 12. Architectural 3D Residence Design -->
+        <article class="project-card" data-category="design">
+          <div class="project-thumb">
+            <img src="images/residence-3d.jpg"
+                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80';"
+                 alt="Modern residential building concept with 3D rendering, landscaping and paved driveway" loading="lazy" />
+            <span class="project-tag orange">3D Visualisation</span>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">Consultancy • Architectural Design &amp; Plans</div>
+            <h3>3D Residences &amp; Council Building Plans</h3>
+            <p>Full 3D architectural visualisations, 196m²–220m² floor plans, East/West elevations, landscaping, and paved driveway concepts.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       7. COMPANY INFORMATION, CONTACT & INTERACTIVE WHATSAPP QUOTE BUILDER
+       ======================================================================== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header center">
+        <div class="eyebrow">06 • Company Information &amp; Contact</div>
+        <h2 class="section-title">Let's Build Something That Lasts</h2>
+        <p class="section-desc">
+          Contact us for structural &amp; architectural consultancy, contracting, construction, or material supply enquiries.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="company-info-card">
+          <h3>Corporate Profile</h3>
+          <table class="reg-table">
+            <tr>
+              <td>Registered Name</td>
+              <td>DAMCHI TERRA WORKS (PRIVATE) LIMITED</td>
+            </tr>
+            <tr>
+              <td>Registration Number</td>
+              <td>121207A0262026</td>
+            </tr>
+            <tr>
+              <td>Date of Incorporation</td>
+              <td>17 June 2026</td>
+            </tr>
+            <tr>
+              <td>Legal Status</td>
+              <td>Private company limited, incorporated under the Companies &amp; Other Business Entities Act [Chapter 24:31], Zimbabwe</td>
+            </tr>
+          </table>
+
+          <div class="contact-detail-list">
+            <div class="contact-detail">
+              <div class="contact-icon-box">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <strong>Physical Address</strong>
+                <span>8485 Adelaide Park</span>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-icon-box">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <strong>WhatsApp Quote Desk &amp; Telephone</strong>
+                <a href="https://wa.me/263713176105?text=Hello%20Damchi%20Terra%20Works%20(Private)%20Limited%2C%20I%20would%20like%20to%20request%20a%20quote." target="_blank" rel="noopener noreferrer">WhatsApp: +263 713 176 105</a><br />
+                <span style="font-size:0.84rem; color:#CBD5E1; font-weight:500;">Office Lines: 0787 254 935 / 0777 344 172</span>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-icon-box">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              </div>
+              <div>
+                <strong>Official Email</strong>
+                <a href="mailto:damchiterraworks@gmail.com">damchiterraworks@gmail.com</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-icon-box">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </div>
+              <div>
+                <strong>Facebook Page</strong>
+                <span>Damchi Terra Works Pvt LTD</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://wa.me/263713176105?text=Hello%20Damchi%20Terra%20Works%20(Private)%20Limited%2C%20I%20would%20like%20to%20request%20a%20construction%20quote." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%;">
+            Direct WhatsApp Chat (+263 713 176 105)
+          </a>
+        </div>
+
+        <div class="quote-form-card">
+          <h3>Request a Detailed Quote</h3>
+          <p>Enter your project specifications below—your brief will be formatted and sent straight to our WhatsApp engineering desk (+263 713 176 105).</p>
+
+          <form id="quoteForm">
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="clientName">Full Name / Organisation *</label>
+                <input type="text" id="clientName" placeholder="e.g. Tatenda Moyo / Private Developer" required />
+              </div>
+
+              <div class="form-group">
+                <label for="clientPhone">Phone Number *</label>
+                <input type="tel" id="clientPhone" placeholder="e.g. +263 7..." required />
+              </div>
+
+              <div class="form-group">
+                <label for="serviceType">Service Required *</label>
+                <select id="serviceType" required>
+                  <option value="">Select a Service...</option>
+                  <option value="Structural Drawings & Designs">Structural Drawings &amp; Designs</option>
+                  <option value="Architectural Drawings & 3D Designs">Architectural Drawings &amp; 3D Designs</option>
+                  <option value="Contracting Services">Contracting Services</option>
+                  <option value="Project Management">Project Management</option>
+                  <option value="Construction Services (Building / Roads / Civil)">Construction Services (Building / Roads / Civil)</option>
+                  <option value="Material Supply (Cement, Aggregates, Bricks)">Material Supply (Cement, Aggregates, Bricks)</option>
+                  <option value="Steel Doors, Burglar Bars & Carports">Steel Doors, Burglar Bars &amp; Carports</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="projectLocation">Site Location *</label>
+                <input type="text" id="projectLocation" placeholder="e.g. Adelaide Park, Harare / Ruwa" required />
+              </div>
+
+              <div class="form-group full">
+                <label for="timeline">Preferred Start Timeline</label>
+                <select id="timeline">
+                  <option value="Immediate / Within 2 Weeks">Immediate / Within 2 Weeks</option>
+                  <option value="Within 1 Month">Within 1 Month</option>
+                  <option value="1 – 3 Months (Planning & BOQ Stage)">1 – 3 Months (Planning &amp; BOQ Stage)</option>
+                  <option value="Council Approval / Tender Estimate">Council Approval / Tender Estimate</option>
+                </select>
+              </div>
+
+              <div class="form-group full">
+                <label for="projectDetails">Project Scope &amp; Details *</label>
+                <textarea id="projectDetails" rows="4" placeholder="Describe floor area, road length, quantities of cement/aggregates, or site requirements..." required></textarea>
+              </div>
+
+              <div class="form-group full">
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 1rem;">
+                  Send Quote Request via WhatsApp
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <div id="formFeedback" class="form-feedback"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       8. FOOTER
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <svg viewBox="0 0 320 260"><use href="#damchi-logo-dark"/></svg>
+          </div>
+          <p style="font-size: 0.89rem; color: #94A3B8; max-width: 310px;">
+            DAMCHI TERRA WORKS (PRIVATE) LIMITED • Reg. No. 121207A0262026.<br />
+            Consultancy • Contracting • Project Management • Construction • Material Supply.
+          </p>
+        </div>
+
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us &amp; Values</a></li>
+            <li><a href="#approach">3D Build &amp; Approach</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#projects">Our Work</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Services</h4>
+          <ul class="footer-links">
+            <li><a href="#services">Structural &amp; Architectural Design</a></li>
+            <li><a href="#services">Contracting Services</a></li>
+            <li><a href="#services">Project Management</a></li>
+            <li><a href="#services">Roadworks &amp; Civil Construction</a></li>
+            <li><a href="#services">Material Supply</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Direct Contact</h4>
+          <p style="font-size: 0.88rem; color: #94A3B8; margin-bottom: 0.5rem;">8485 Adelaide Park, Zimbabwe</p>
+          <p style="font-size: 0.88rem; color: #94A3B8; margin-bottom: 0.5rem;">
+            <a href="mailto:damchiterraworks@gmail.com" style="color:#E2E8F0;">damchiterraworks@gmail.com</a>
+          </p>
+          <p style="font-size: 0.88rem; color: #94A3B8; margin-bottom: 1rem;">
+            Tel: 0787 254 935 / 0777 344 172<br />
+            WhatsApp: +263 713 176 105
+          </p>
+          <a href="https://wa.me/263713176105?text=Hello%20Damchi%20Terra%20Works%20(Private)%20Limited%2C%20I%20would%20like%20to%20request%20a%20construction%20quote." target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding: 0.68rem 1.25rem; font-size: 0.86rem;">
+            WhatsApp Quote
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year"></span> Damchi Terra Works (Private) Limited | Reg. No. 121207A0262026 | Incorporated 17 June 2026</span>
+        <span>Companies &amp; Other Business Entities Act [Chapter 24:31], Zimbabwe</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       FLOATING WHATSAPP WIDGET (+263713176105)
+       ======================================================================== -->
+  <div class="whatsapp-float">
+    <span class="wa-tooltip">Request a Quote on WhatsApp</span>
+    <a href="https://wa.me/263713176105?text=Hello%20Damchi%20Terra%20Works%20(Private)%20Limited%2C%20I%20would%20like%20to%20request%20a%20construction%20quote."
+       target="_blank"
+       rel="noopener noreferrer"
+       class="wa-btn"
+       aria-label="Chat with Damchi Terra Works on WhatsApp">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5.016l-1.406 5.141 5.266-1.375c1.469.797 3.109 1.219 4.766 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.031-1.313-5-4.375-5.156-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406 0 .578.016.188.016.438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.031.547-.094.203-.156.328-.313.5-.156.172-.328.391-.469.516-.156.156-.313.328-.141.641.172.313.781 1.297 1.672 2.094 1.156 1.031 2.125 1.344 2.438 1.5.313.156.484.125.672-.078.188-.203.766-.891.969-1.203.203-.313.406-.266.688-.156.281.109 1.797.844 2.109 1 .313.156.516.234.594.359.078.125.078.734-.172 1.438z"/>
+      </svg>
+    </a>
+  </div>
+
+  <!-- ========================================================================
+       INTERACTIVE JAVASCRIPT
+       ======================================================================== -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      // 0. Hero Background Video Pause/Play Toggle
+      const heroVideo = document.getElementById("heroVideo");
+      const videoToggleBtn = document.getElementById("videoToggleBtn");
+      const videoToggleIcon = document.getElementById("videoToggleIcon");
+      const videoToggleText = document.getElementById("videoToggleText");
+
+      if (heroVideo && videoToggleBtn) {
+        videoToggleBtn.addEventListener("click", () => {
+          if (heroVideo.paused) {
+            heroVideo.play();
+            videoToggleIcon.textContent = "❚❚";
+            videoToggleText.textContent = "Pause Video";
+          } else {
+            heroVideo.pause();
+            videoToggleIcon.textContent = "▶";
+            videoToggleText.textContent = "Play Video";
+          }
+        });
+      }
+
+      // 1. Mobile Navigation Drawer
+      const mobileToggle = document.getElementById("mobileToggle");
+      const navLinks = document.getElementById("navLinks");
+
+      mobileToggle.addEventListener("click", () => {
+        const isOpen = navLinks.classList.toggle("open");
+        mobileToggle.setAttribute("aria-expanded", isOpen);
+      });
+
+      navLinks.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+          navLinks.classList.remove("open");
+          mobileToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+
+      // 2. Animated Counters
+      const counters = document.querySelectorAll(".counter");
+      let countersStarted = false;
+
+      const animateCounters = () => {
+        if (countersStarted) return;
+        countersStarted = true;
+        counters.forEach(counter => {
+          const target = +counter.getAttribute("data-target");
+          let current = 0;
+          const step = Math.max(1, Math.ceil(target / 35));
+          const timer = setInterval(() => {
+            current += step;
+            if (current >= target) {
+              counter.textContent = target;
+              clearInterval(timer);
+            } else {
+              counter.textContent = current;
+            }
+          }, 28);
+        });
+      };
+
+      const statsSection = document.querySelector(".stats-wrapper");
+      const statsObserver = new IntersectionObserver((entries) => {
+        if (entries[0].isIntersecting) {
+          animateCounters();
+          statsObserver.disconnect();
+        }
+      }, { threshold: 0.3 });
+      if (statsSection) statsObserver.observe(statsSection);
+
+      // 3. Interactive 3D House Construction & 360° Orbit Controls
+      const stepItems = document.querySelectorAll(".build-step-item");
+      const stages3d = document.querySelectorAll(".stage-3d");
+      const stageLabel = document.getElementById("stageLabel");
+      const stagePercent = document.getElementById("stagePercent");
+      const progressFill = document.getElementById("buildProgressFill");
+      const approachSection = document.getElementById("approach");
+
+      const stageMeta = {
+        1: { label: "PHASE 01: SITE CLEARING & EARTHWORKS PAD", pct: "20%" },
+        2: { label: "PHASE 02: REINFORCED CONCRETE FOUNDATION", pct: "40%" },
+        3: { label: "PHASE 03: MASONRY WALLS, GARAGE & PILLAR", pct: "60%" },
+        4: { label: "PHASE 04: SKILLION ROOF, GLAZING & SHUTTER", pct: "80%" },
+        5: { label: "PHASE 05: PAVED DRIVEWAY & HANDOVER", pct: "100%" }
+      };
+
+      let currentStep = 1;
+      let manualStepSelected = false;
+
+      const setBuildStage = (step) => {
+        currentStep = step;
+        stepItems.forEach(item => item.classList.toggle("active", +item.dataset.step === step));
+        stages3d.forEach(stage => stage.classList.toggle("visible", +stage.dataset.layer <= step));
+        stageLabel.textContent = stageMeta[step].label;
+        stagePercent.textContent = `${stageMeta[step].pct} COMPLETE`;
+        progressFill.style.width = stageMeta[step].pct;
+      };
+
+      stepItems.forEach(item => {
+        item.addEventListener("click", () => {
+          manualStepSelected = true;
+          setBuildStage(+item.dataset.step);
+        });
+      });
+
+      window.addEventListener("scroll", () => {
+        if (manualStepSelected || !approachSection) return;
+        const rect = approachSection.getBoundingClientRect();
+        const winH = window.innerHeight;
+        if (rect.top < winH * 0.78 && rect.bottom > winH * 0.22) {
+          const travel = rect.height + winH * 0.3;
+          const progressed = (winH * 0.78) - rect.top;
+          const ratio = Math.min(Math.max(progressed / travel, 0), 1);
+          const step = Math.min(5, Math.max(1, Math.ceil(ratio * 5)));
+          if (step !== currentStep) setBuildStage(step);
+        }
+      }, { passive: true });
+
+      const viewport3d = document.getElementById("viewport3d");
+      const world3d = document.getElementById("world3d");
+      const camBtns = document.querySelectorAll(".cam-btn[data-cam]");
+      const autoOrbitBtn = document.getElementById("autoOrbitBtn");
+
+      let rotX = 60;
+      let rotZ = -36;
+      let isDragging = false;
+      let startX = 0;
+      let startY = 0;
+      let autoOrbit = false;
+      let orbitRAF = null;
+
+      const getMobileScale = () => {
+        if (window.innerWidth <= 480) return 0.72;
+        if (window.innerWidth <= 768) return 0.84;
+        return 1;
+      };
+
+      const applyTransform = (smooth = false) => {
+        world3d.classList.toggle("smooth-cam", smooth);
+        world3d.style.transform = `rotateX(${rotX}deg) rotateZ(${rotZ}deg) scale(${getMobileScale()})`;
+      };
+
+      const startDrag = (x, y) => {
+        isDragging = true;
+        startX = x;
+        startY = y;
+        stopAutoOrbit();
+      };
+
+      const moveDrag = (x, y) => {
+        if (!isDragging) return;
+        const dx = x - startX;
+        const dy = y - startY;
+        rotZ -= dx * 0.45;
+        rotX = Math.max(18, Math.min(84, rotX - dy * 0.35));
+        startX = x;
+        startY = y;
+        applyTransform(false);
+      };
+
+      const endDrag = () => { isDragging = false; };
+
+      viewport3d.addEventListener("mousedown", e => startDrag(e.clientX, e.clientY));
+      window.addEventListener("mousemove", e => moveDrag(e.clientX, e.clientY));
+      window.addEventListener("mouseup", endDrag);
+
+      viewport3d.addEventListener("touchstart", e => {
+        if (e.touches.length === 1) startDrag(e.touches[0].clientX, e.touches[0].clientY);
+      }, { passive: true });
+
+      viewport3d.addEventListener("touchmove", e => {
+        if (e.touches.length === 1) {
+          e.preventDefault();
+          moveDrag(e.touches[0].clientX, e.touches[0].clientY);
+        }
+      }, { passive: false });
+
+      window.addEventListener("touchend", endDrag);
+      window.addEventListener("resize", () => applyTransform(false));
+
+      camBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          stopAutoOrbit();
+          camBtns.forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          const mode = btn.dataset.cam;
+          if (mode === "iso") { rotX = 60; rotZ = -36; }
+          if (mode === "front") { rotX = 82; rotZ = 0; }
+          if (mode === "aerial") { rotX = 18; rotZ = 0; }
+          applyTransform(true);
+        });
+      });
+
+      const spinLoop = () => {
+        if (!autoOrbit) return;
+        rotZ = (rotZ + 0.35) % 360;
+        applyTransform(false);
+        orbitRAF = requestAnimationFrame(spinLoop);
+      };
+
+      const stopAutoOrbit = () => {
+        autoOrbit = false;
+        autoOrbitBtn.textContent = "Auto-Spin: Off";
+        autoOrbitBtn.classList.remove("active");
+        if (orbitRAF) cancelAnimationFrame(orbitRAF);
+      };
+
+      autoOrbitBtn.addEventListener("click", () => {
+        if (autoOrbit) {
+          stopAutoOrbit();
+        } else {
+          autoOrbit = true;
+          autoOrbitBtn.textContent = "Auto-Spin: On";
+          autoOrbitBtn.classList.add("active");
+          spinLoop();
+        }
+      });
+
+      applyTransform(false);
+
+      // 4. Portfolio Filter
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const projectCards = document.querySelectorAll(".project-card");
+
+      filterBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          const filter = btn.dataset.filter;
+          projectCards.forEach(card => {
+            card.classList.toggle("hidden", filter !== "all" && card.dataset.category !== filter);
+          });
+        });
+      });
+
+      // 5. Interactive Quote Request Form -> Pre-filled WhatsApp (+263713176105)
+      const quoteForm = document.getElementById("quoteForm");
+      const formFeedback = document.getElementById("formFeedback");
+      const WHATSAPP_NUMBER = "263713176105";
+
+      quoteForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById("clientName").value.trim();
+        const phone = document.getElementById("clientPhone").value.trim();
+        const service = document.getElementById("serviceType").value.trim();
+        const location = document.getElementById("projectLocation").value.trim();
+        const timeline = document.getElementById("timeline").value.trim();
+        const details = document.getElementById("projectDetails").value.trim();
+
+        const compiledMessage =
+          `Hello Damchi Terra Works (Private) Limited, I would like to request a quote.\n\n` +
+          `*Client / Company:* ${name}\n` +
+          `*Contact Number:* ${phone}\n` +
+          `*Service Required:* ${service}\n` +
+          `*Site Location:* ${location}\n` +
+          `*Preferred Timeline:* ${timeline}\n` +
+          `*Project Details:* ${details}`;
+
+        const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(compiledMessage)}`;
+
+        formFeedback.style.display = "block";
+        formFeedback.innerHTML = `
+          <strong>Quote brief compiled!</strong> Opening WhatsApp (+263 713 176 105) now...
+          If your browser blocked the popup, <a href="${whatsappURL}" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; font-weight: 700;">click here to send via WhatsApp</a>.
+        `;
+
+        window.open(whatsappURL, "_blank", "noopener,noreferrer");
+      });
+    });
+  </script>
+</body>
+</html>
+
+
